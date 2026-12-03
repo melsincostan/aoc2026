@@ -1,1 +1,0 @@
-/home/melusine/Nextcloud/Machines/RedPanda/code/aoc2026/day01/target/debug/day01: /home/melusine/Nextcloud/Machines/RedPanda/code/aoc2026/day01/src/main.rs /home/melusine/Nextcloud/Machines/RedPanda/code/aoc2026/day01/src/part1.rs /home/melusine/Nextcloud/Machines/RedPanda/code/aoc2026/day01/src/part2.rs
