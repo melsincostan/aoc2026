@@ -11,7 +11,7 @@ pub fn solve(input: &str) -> usize {
         .sum()
 }
 
-fn barcode_pattern(barcode: &str) -> String {
+pub fn barcode_pattern(barcode: &str) -> String {
     for i in 1..barcode.len() {
         if patmat(subslp(barcode, i)) {
             let mut abc = "?".repeat(i);
